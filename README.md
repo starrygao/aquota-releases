@@ -29,7 +29,7 @@ The higher the blue, the more is used. That is all there is to learn.
 
 ## In sight without opening it
 
-The menu bar shows how much is used. Click it for the details. At the side of the screen there is a circle for every AI. Point at one and it opens.
+The menu bar shows how much is used. Click it for the details, or right-click to choose what it shows: which AIs, and how much of each is used, left, or left for today, with the time to the reset if you like. At the side of the screen there is a circle for every AI. Point at one and it opens.
 
 <img src="images/en/desktop.png" alt="The panel under the menu bar, and the sidebar with a circle for each of four AIs">
 
@@ -57,7 +57,7 @@ What the same work would have cost at API prices, and whether the plan is worth 
 - **What is running:** which agent works on which project, on this Mac and on Windows computers you reach over SSH, and how much of the machine it takes.
 - **Pay-as-you-go:** what is left of a balance, what a day costs, and a monthly budget for your API keys.
 - **In the terminal:** an `aquota` command, so that scripts and agents can pick an AI that has quota left.
-- English and Chinese, light and dark, in your time zone and by your clock.
+- **In your language:** English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish. Light and dark, in your time zone and by your clock.
 
 <a name="iphone"></a>
 
